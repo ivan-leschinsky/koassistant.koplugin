@@ -109,13 +109,15 @@ end
 -- GitHub repository URLs
 -- Used for update checking and HTTP headers (OpenRouter)
 -- Single source of truth for repository location
+-- This fork: updates come from its own releases, so an upstream release never
+-- replaces the Russian name matching; merge upstream here instead
 Constants.GITHUB = {
-    REPO_OWNER = "zeeyado",
+    REPO_OWNER = "ivan-leschinsky",
     REPO_NAME = "koassistant.koplugin",
-    URL = "https://github.com/zeeyado/koassistant.koplugin",
+    URL = "https://github.com/ivan-leschinsky/koassistant.koplugin",
     -- per_page=5: the checker only needs the newest releases; the default (30, with
     -- full markdown bodies) is hundreds of KB json.decode'd on the UI thread
-    API_URL = "https://api.github.com/repos/zeeyado/koassistant.koplugin/releases?per_page=5",
+    API_URL = "https://api.github.com/repos/ivan-leschinsky/koassistant.koplugin/releases?per_page=5",
 }
 
 -- Text extraction defaults (single source of truth)
